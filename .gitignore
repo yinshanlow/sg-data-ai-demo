@@ -19,3 +19,8 @@ _SUCCESS
 .DS_Store
 .vscode/
 .idea/
+
+# Env files
+.env
+.env.*
+!.env.example
